@@ -1,0 +1,20 @@
+Bản quyền © 2026 Lê Bá Tâm
+(tài khoản GitHub: batam2107)
+
+Phần mềm này, gồm mã nguồn, giao diện và tài liệu do Lê Bá Tâm làm ra, thuộc về Lê Bá Tâm.
+
+Được phép:
+- Mở trang dùng thử bằng trình duyệt để xem.
+- Cơ quan được Lê Bá Tâm cài đặt thì dùng phần mềm cho công việc của mình.
+
+Khi chưa được Lê Bá Tâm đồng ý bằng văn bản, không được:
+- Sao chép, sửa, hay làm phần mềm khác dựa trên phần mềm này.
+- Phát hành, bán, cho thuê, hay triển khai cho cơ quan, cá nhân khác.
+- Gỡ hoặc đổi thông báo này.
+
+Không thuộc thông báo này: những phần do người khác làm, vẫn theo giấy phép riêng của họ. Gồm phông chữ (thư mục phong), thư viện (thư mục vendor, sql.js, buffer, noble-hashes và các gói trong package-lock.json), danh sách từ tiếng Việt theo GPL (tu-dien/GIAY-PHEP.txt), và các skill có tệp NGUON.txt.
+Người dùng GitHub vẫn có các quyền mà điều khoản của GitHub dành cho kho công khai, như xem và tách kho ngay trên GitHub.
+
+---
+Copyright © 2026 Lê Bá Tâm. All rights reserved.
+You may view the online demo. No copying, modification, redistribution, resale or deployment for others without prior written permission. Third-party components (fonts, libraries, GPL word lists) remain under their own licenses.
