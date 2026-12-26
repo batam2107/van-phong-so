@@ -1,0 +1,2 @@
+GSAP 3.15.1, GreenSock. Tải từ npm (gói gsap), tệp dist/gsap.min.js, giữ nguyên không sửa.
+Giấy phép miễn phí chuẩn của GreenSock, kể cả dùng cho công việc: https://gsap.com/standard-license
