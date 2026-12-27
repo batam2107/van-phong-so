@@ -18,3 +18,5 @@ Người dùng GitHub vẫn có các quyền mà điều khoản của GitHub d�
 ---
 Copyright © 2026 Lê Bá Tâm. All rights reserved.
 You may view the online demo. No copying, modification, redistribution, resale or deployment for others without prior written permission. Third-party components (fonts, libraries, GPL word lists) remain under their own licenses.
+
+Phần nghe tiếng nói không đi kèm gói này. Khi quản trị bấm Cài đặt, phần mềm tải từ nơi phát hành gốc, và các phần đó theo giấy phép của tác giả: sherpa-onnx (Apache-2.0), mô hình chép lời tiếng Việt Zipformer của nhóm k2-fsa phát hành, mô hình tách giọng pyannote segmentation 3.0 (MIT), mô hình giọng nói 3D-Speaker (Apache-2.0).
